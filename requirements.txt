@@ -1,0 +1,5 @@
+langchain
+langchain-extract
+pypdf
+pandas
+openai

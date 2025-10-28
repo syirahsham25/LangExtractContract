@@ -1,0 +1,27 @@
+{
+    "Academy_Name": "",
+    "DfE_Number": "",
+    "MAT_Name": "",
+    "Document_Type": "",
+    "Access_Contact_Name": "",
+    "Access_Contact_Email": "",
+    "Customer_Contact_Name": "",
+    "Customer_Contact_Email": "",
+    "Start_Date": "",
+    "Permitted_Users": "",
+    "Implementation": [],
+    "Products": [
+        {
+            "Product_Name": "",
+            "Price_Per_Unit": "",
+            "No_of_Units": "",
+            "Annual_SaaS_Fee": ""
+        }
+    ],
+    "Annual_SaaS_Fee": "",
+    "Customer_Success_Plan_Level": "",
+    "Customer_Success_Plan_Fees": "",
+    "Total_Annual_Fee": "",
+    "Has_Product": false,
+    "Source_File": "HCS3509_2.pdf"
+}
